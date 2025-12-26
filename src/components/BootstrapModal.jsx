@@ -114,7 +114,8 @@ const handleSubmit = async (e) => {
 
     // 1. API Call
     const response = await axios.post(
-      "https://prehome-website-backend-service.onrender.com/submit-waitlist",
+      // "https://prehome-website-backend-service.onrender.com/submit-waitlist",
+      "/submit-waitlist",
       payload
     );
 

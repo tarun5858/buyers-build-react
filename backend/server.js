@@ -167,7 +167,7 @@ app.use(express.static(buildPath));
 
 // 3. Catch-all route: Send index.html for any request that isn't an API call
 // This ensures React Router works correctly on refresh
-app.get('*', (req, res) => {
+app.get('/:path', (req, res) => {
   res.sendFile(path.join(buildPath, 'index.html'));
 });
 
